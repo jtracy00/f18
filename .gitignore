@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.blend1
+# pipeline intermediates (rebuild with sh tools/blender/skin/build.sh)
+blender/build/
+blender/rest/
+blender/procedural.jet
+blender/f18.obj
+blender/f18_parts.json
+# reference drawings and photos are not distributed (see README, "References")
+blender/refs/
+tools/refs/
